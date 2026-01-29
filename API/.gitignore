@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual Environment
+FT/
+env/
+
+# Environment files
+.env
+
+# VS Code
+.vscode/
+
+# Uploads
+uploads/
